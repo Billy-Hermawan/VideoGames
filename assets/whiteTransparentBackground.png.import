@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b25bwvegl8e4m"
-path="res://.godot/imported/monochrome_tilemap_transparent_packed.png-e7508221f5a2cd4dfd21e6cd480e6bc6.ctex"
+uid="uid://dudusgtw1vshu"
+path="res://.godot/imported/whiteTransparentBackground.png-875b0c630d829cce6d068a4f5fad4c89.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/monochrome_tilemap_transparent_packed.png"
-dest_files=["res://.godot/imported/monochrome_tilemap_transparent_packed.png-e7508221f5a2cd4dfd21e6cd480e6bc6.ctex"]
+source_file="res://assets/whiteTransparentBackground.png"
+dest_files=["res://.godot/imported/whiteTransparentBackground.png-875b0c630d829cce6d068a4f5fad4c89.ctex"]
 
 [params]
 
