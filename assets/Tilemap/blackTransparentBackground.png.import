@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dygi5qddc1us5"
-path="res://.godot/imported/blackTransparentBackground.png-dafc445520a2c5dde3a4df80b7c66533.ctex"
+path="res://.godot/imported/blackTransparentBackground.png-4ab5607086377efb54deb97285d261d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blackTransparentBackground.png"
-dest_files=["res://.godot/imported/blackTransparentBackground.png-dafc445520a2c5dde3a4df80b7c66533.ctex"]
+source_file="res://assets/Tilemap/blackTransparentBackground.png"
+dest_files=["res://.godot/imported/blackTransparentBackground.png-4ab5607086377efb54deb97285d261d3.ctex"]
 
 [params]
 
