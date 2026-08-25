@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="PackedScene" uid="uid://dsh7k0hqshhkv" path="res://scenes/characters/wStickMan.tscn" id="2_white"]
+[ext_resource type="PackedScene" uid="uid://dxuk58qp42x7i" path="res://scenes/characters/bStickMan.tscn" id="3_black"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(14, 22)
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("1_player")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_player")
+
+[node name="WhiteArt" parent="." instance=ExtResource("2_white")]
+
+[node name="BlackArt" parent="." instance=ExtResource("3_black")]
+visible = false
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2, 2)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0

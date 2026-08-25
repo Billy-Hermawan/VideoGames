@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://b14j4p3crwgfn" path="res://assets/Tilemap/whiteBlackBackground.png" id="1_ny0t1"]
 [ext_resource type="Texture2D" uid="uid://dudusgtw1vshu" path="res://assets/Tilemap/whiteTransparentBackground.png" id="2_r4e4k"]
 [ext_resource type="Texture2D" uid="uid://dygi5qddc1us5" path="res://assets/Tilemap/blackTransparentBackground.png" id="3_r4e4k"]
+[ext_resource type="Script" uid="uid://0fqd1nf0jo5y" path="res://scripts/level.gd" id="4_lvlsc"]
+[ext_resource type="PackedScene" path="res://scenes/characters/Player.tscn" id="5_plyrs"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lkjt4"]
 texture = ExtResource("1_ny0t1")
@@ -1326,6 +1328,7 @@ size = Vector2(16, 576)
 size = Vector2(16, 16)
 
 [node name="Test" type="Node2D" unique_id=633161167]
+script = ExtResource("4_lvlsc")
 
 [node name="blackMap" type="TileMap" parent="." unique_id=1195915836]
 format = 2
@@ -1343,6 +1346,8 @@ tile_map_data = PackedByteArray("AAARABUACAAQAAIAAAAyABYABwAQAAIAAAApABIACAADAAk
 tile_set = SubResource("TileSet_fm8fw")
 
 [node name="whiteMap" type="TileMap" parent="." unique_id=1863203642]
+visible = false
+position = Vector2(0, 608)
 scale = Vector2(1, -1)
 format = 2
 
@@ -1413,6 +1418,8 @@ position = Vector2(632, 296)
 shape = SubResource("RectangleShape2D_u1nm5")
 
 [node name="whiteHitboxes" type="StaticBody2D" parent="." unique_id=1244432500]
+visible = false
+position = Vector2(0, 608)
 scale = Vector2(-1, 1)
 
 [node name="hitboxes9" type="CollisionShape2D" parent="whiteHitboxes" unique_id=1185654503]
@@ -1499,6 +1506,7 @@ shape = SubResource("RectangleShape2D_4ksiy")
 debug_color = Color(0.99054974, 0, 0.2826769, 0.41960785)
 
 [node name="whiteDeath" type="StaticBody2D" parent="." unique_id=442970040]
+position = Vector2(0, 608)
 
 [node name="w2" type="CollisionShape2D" parent="whiteDeath" unique_id=1893216775]
 position = Vector2(840, -304)
@@ -1529,7 +1537,7 @@ shape = SubResource("RectangleShape2D_1ijy3")
 debug_color = Color(0.99215686, 0, 0.28235295, 0.41960785)
 
 [node name="exit" type="CollisionShape2D" parent="." unique_id=25929496]
-position = Vector2(808, -360)
+position = Vector2(808, 248)
 shape = SubResource("RectangleShape2D_rlot0")
 debug_color = Color(7.219613e-08, 0.64880884, 0.17868954, 0.41960785)
 
@@ -1537,3 +1545,7 @@ debug_color = Color(7.219613e-08, 0.64880884, 0.17868954, 0.41960785)
 position = Vector2(280, 344)
 shape = SubResource("RectangleShape2D_rlot0")
 debug_color = Color(0.6362454, 0.5247026, 0.020603234, 0.41960785)
+
+[node name="Player" parent="." unique_id=1147218275 instance=ExtResource("5_plyrs")]
+position = Vector2(280, 332)
+base_speed = 50.0

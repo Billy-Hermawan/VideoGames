@@ -178,10 +178,12 @@ radius = 11.0
 [node name="bStickMan" type="Node2D" unique_id=1098576191]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1077072802]
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_ibdjy")
 animation = &"wakeUp"
 frame_progress = 0.98981714
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=563340977]
 position = Vector2(0, 3)
+scale = Vector2(0.5, 0.5)
 shape = SubResource("CircleShape2D_gme8i")
